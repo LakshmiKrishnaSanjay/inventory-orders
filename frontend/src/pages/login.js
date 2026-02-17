@@ -19,6 +19,7 @@ export default function LoginPage() {
 
       // store token if needed
       sessionStorage.setItem("token", data.token);
+       sessionStorage.setItem("role", data.role);
 
       // navigate based on role
       if (data.role === "admin") router.push("/dashboard/admin");

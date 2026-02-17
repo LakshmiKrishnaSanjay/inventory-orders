@@ -6,7 +6,7 @@ export default function ViewerDashboard() {
       <h1 className="text-3xl font-bold mb-6">Viewer Dashboard</h1>
 
       {/* Dashboard Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6 ">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mb-6 ">
         <div className="p-4 bg-white rounded shadow">
           <h2 className="text-xl font-semibold">Total Products</h2>
           <p className="text-2xl mt-2">120</p>
@@ -15,12 +15,27 @@ export default function ViewerDashboard() {
           <h2 className="text-xl font-semibold">Total Orders</h2>
           <p className="text-2xl mt-2">75</p>
         </div>
-        <div className="p-4 bg-white rounded shadow">
-          <h2 className="text-xl font-semibold">Pending Orders</h2>
-          <p className="text-2xl mt-2">10</p>
-        </div>
 
       </div>
+
+            {/* Action Buttons */}
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mb-6 ">
+
+
+  <Link href="/products/viewProduct">
+    <button className="w-full bg-green-600 text-white p-3 rounded shadow hover:bg-green-700">
+      View Products
+    </button>
+  </Link>
+
+  <Link href="/orders">
+    <button className="w-full bg-purple-600 text-white p-3 rounded shadow hover:bg-purple-700">
+      View Orders
+    </button>
+  </Link>
+
+</div>
+
 
       {/* Products Table */}
       <div className="mb-6 bg-white rounded shadow p-4">

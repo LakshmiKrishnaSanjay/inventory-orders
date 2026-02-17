@@ -25,6 +25,34 @@ export default function AdminDashboard() {
         </div>
       </div>
 
+      {/* Action Buttons */}
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+  <Link href="/products/newProduct">
+    <button className="w-full bg-blue-600 text-white p-3 rounded shadow hover:bg-blue-700">
+      + Add New Product
+    </button>
+  </Link>
+
+  <Link href="/products/viewProduct">
+    <button className="w-full bg-green-600 text-white p-3 rounded shadow hover:bg-green-700">
+      View Products
+    </button>
+  </Link>
+
+  <Link href="/orders">
+    <button className="w-full bg-purple-600 text-white p-3 rounded shadow hover:bg-purple-700">
+      View Orders
+    </button>
+  </Link>
+
+  <Link href="/products/manage-stock">
+    <button className="w-full bg-orange-600 text-white p-3 rounded shadow hover:bg-orange-700">
+      Manage Stock Levels
+    </button>
+  </Link>
+</div>
+
+
       {/* Products Table */}
       <div className="mb-6 bg-white rounded shadow p-4">
         <h2 className="text-2xl font-bold mb-3">Products</h2>
