@@ -1,9 +1,9 @@
 import Link from "next/link";
 
-export default function AdminDashboard() {
+export default function StaffDashboard() {
   return (
     <div className="min-h-screen bg-gray-100 p-6 text-black">
-      <h1 className="text-3xl font-bold mb-6">Admin Dashboard</h1>
+      <h1 className="text-3xl font-bold mb-6">Staff Dashboard</h1>
 
       {/* Dashboard Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6 ">
